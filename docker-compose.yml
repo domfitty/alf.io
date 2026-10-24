@@ -1,6 +1,7 @@
 services:
     db:
         image: postgres:10
+        restart: unless-stopped
         env_file:
             - .env
         healthcheck:
@@ -18,6 +19,7 @@ services:
     alfio:
         # versione fissata (09/10/2026): stessa immagine in esercizio, digest sha256:cc921decdca2…
         image: alfio/alf.io:2.0-M5-2609
+        restart: unless-stopped
         env_file:
             - .env
         depends_on:
