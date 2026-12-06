@@ -1,6 +1,6 @@
 services:
     db:
-        image: postgres:10
+        image: image: postgres:17@sha256:97fb53376be3e4fb1a8a61421daa69dcc3bf2fa39bda3259f5245f9a455af1a9
         restart: unless-stopped
         env_file:
             - .env
@@ -12,7 +12,7 @@ services:
             timeout: 10s
         # 5432 non pubblicata (09/10/2026): il DB serve solo ad Alf.io, sulla rete dello stack.
         volumes:
-            - /home/domfitty/alfio/postgres-data:/var/lib/postgresql/data
+            - /home/domfitty/alfio/postgres17-data:/var/lib/postgresql/data
         networks:
             - alfio_default
 
