@@ -17,8 +17,8 @@ services:
             - alfio_default
 
     alfio:
-        # versione fissata (09/10/2026): stessa immagine in esercizio, digest sha256:cc921decdca2…
-        image: alfio/alf.io:2.0-M5-2609
+        # versione aggiornata (08/12/2026)
+        image: alfio/alf.io:2.0-M5-2609-2@sha256:b61d1439e6157681298aa79fb15cc02027c28338b0106850a4feab08e7478401
         restart: unless-stopped
         env_file:
             - .env
